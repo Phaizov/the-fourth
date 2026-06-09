@@ -1,0 +1,26 @@
+# The Fourth — Git ignore
+# 
+# Players often treat their Birth Record as deeply personal.
+# Uncomment or adjust the lines below according to your preference.
+
+# Recommended: keep your personal play private
+# state/birth-record.md
+# state/current-game-state.md
+# state/chamber-progress-tracker.md
+
+# Keep only the templates and rules in version control
+# (uncomment the lines above if you want your actual play to be private)
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.log
+
+# Temporary player notes (optional)
+notes/
+tmp/
+*.tmp
