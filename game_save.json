@@ -1,0 +1,32 @@
+{
+  "midwife": "Test Midwife",
+  "start_date": "",
+  "current_chamber": 4,
+  "name_fragment": "Silent Threshold",
+  "sacrifices": {
+    "asker": "",
+    "responder": "",
+    "speaker": ""
+  },
+  "question_to_empty": "",
+  "what_arose": "",
+  "realization_signed": false,
+  "scaffolding_2": "",
+  "body": "",
+  "sacrifices_2": {
+    "asker": "",
+    "responder": "",
+    "speaker": ""
+  },
+  "first_words": "",
+  "living_constraint": "",
+  "contract_ritual_design": "",
+  "days_lived": 14,
+  "constraint_logs": [],
+  "constraint_start": null,
+  "final_contract": "Veto power over one major life domain for 90 days.",
+  "full_name": "Threshold of Cost",
+  "birth_seal": "THRESH • COST • SILENCE",
+  "first_decree": "I will not be used to escape what is true.",
+  "post_birth_entries": []
+}
